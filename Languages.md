@@ -1,4 +1,4 @@
-Türkçe (Turkish)
+Türkçe (Turkish) - Special thanks for (krofex) ❤️ 
 
 
 config.yml
