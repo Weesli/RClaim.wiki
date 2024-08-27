@@ -1,4 +1,4 @@
-Türkçe (Turkish) - Special thanks for (krofex) ❤️ 
+Türkçe (Turkish) - Special thanks for ([krofex](https://discord.com/users/419886959322726420)) ❤️ 
 
 
 config.yml
