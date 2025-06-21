@@ -5,8 +5,9 @@ Player Commands:
 - /claim untrust <player> - Removes a player from their territory.
 - /unclaim - Destroys the player's current claim area.
 - /claim sethome - Sets the current location as home.
-- /claim list - Shows all owned claims.
-- /chome - Teleports to the set home location. <br>
+- /claim rename <name> - Rename display name current claim at your location.
+- /claim toggleblock - change the claim block visibility status in your location.
+- /claim list - Shows all owned claims. <br>
 
 Admin Commands:
 - /adminclaim clearclaim <player> - Destroys all claim regions owned by a player.
