@@ -1,1 +1,2 @@
-.
+rclaim.claim.limit.<number> - It is an permission that determines how many claims a player can receive (* joker allows unlimited claims)
+rclaim.claim.tp - player that allows players to teleport to claim zones.
