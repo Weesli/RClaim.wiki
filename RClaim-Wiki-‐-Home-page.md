@@ -1,5 +1,6 @@
 ### Welcome to the RClaim wiki!
 ---
 ### Commands
-// command page
+
+[Click and view](https://github.com/Weesli/RClaim/wiki/RClaim-Wiki-%E2%80%90-Commands-page)
 
