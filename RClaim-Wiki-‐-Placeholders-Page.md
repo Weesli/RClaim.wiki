@@ -6,4 +6,5 @@ The placeholders included in the plugin are.
 %rclaim_name% - Return the displayName of the claim
 %rclaim_size% - Return total size of the claim (with subclaims)
 %rclaim_pvp% - Return pvp status of the claim (return with "true" and "false"
+%rclaim_time_raw% - Return the claim time the raw (with number)
 ```
